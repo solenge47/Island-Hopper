@@ -4,7 +4,7 @@ from distance import haversine
 
 
 def build_graph(airports_clean, max_range):
-        """Build an airport network within the given flight range.
+    """Build an airport network within the given flight range.
 
     Parameters:
         airports_clean: DataFrame of medium and large airports.

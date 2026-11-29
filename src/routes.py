@@ -1,5 +1,5 @@
 def add_travel_times(G, airport_info, speed, refuel_time, customs_time):
-        """Add travel time to each flight connection.
+    """Add travel time to each flight connection.
 
     Parameters:
         G: Airport network.
