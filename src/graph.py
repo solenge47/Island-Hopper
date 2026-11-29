@@ -4,7 +4,16 @@ from distance import haversine
 
 
 def build_graph(airports_clean, max_range):
-    """Build an airport network within the given flight range."""
+        """Build an airport network within the given flight range.
+
+    Parameters:
+        airports_clean: DataFrame of medium and large airports.
+        max_range: Maximum flight range in kilometers.
+
+    Returns:
+        A NetworkX graph with airports as nodes
+        and flight connections as edges.
+    """
 
     G = nx.Graph()
     G.add_nodes_from(airports_clean["ident"])

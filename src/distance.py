@@ -2,7 +2,15 @@ import numpy as np
 
 
 def haversine(lat1, lon1, lat2, lon2):
-    """Calculate great-circle distances in kilometers."""
+        """Calculate great-circle distances in kilometers.
+
+    Parameters:
+        lat1, lon1: Coordinates of the first airport in degrees.
+        lat2, lon2: Coordinates of the second airport in degrees.
+
+    Returns:
+        Distance or array of distances in kilometers.
+    """
     R = 6371
 
     lat1 = np.radians(lat1)
