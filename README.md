@@ -31,7 +31,6 @@ The airport dataset is obtained from OurAirports. After data cleaning, 5,282 med
 - `data/` — Airport dataset.
 - `src/` — Python functions and modules.
 - `notebooks/` — Main analysis and results.
-- `results/` — Generated visualizations.
 - `requirements.txt` — Required Python packages.
 
 ## How to Run
